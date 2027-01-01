@@ -4,6 +4,6 @@ Common Lisp client for Verdictan resources and model requests
 
 |---------+------------------------------------------------------------|
 | source  | git:https://github.com/verdictan/sdk.git                  |
-| commit  | e0de844                                                    |
+| commit  | dce9f14                                                    |
 | systems | verdictan                                                 |
 |---------+------------------------------------------------------------|
